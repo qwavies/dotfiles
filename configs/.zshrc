@@ -30,11 +30,11 @@ setopt MENU_COMPLETE
 # -----------------
 
 # eza
-alias ls="eza -T --level=1  --group-directories-first --icons ."
-alias lls="eza -Tla --level=1  --group-directories-first --icons ."
-alias ll="eza -T --level=2  --group-directories-first --icons ."
-alias lll="eza -T --level=3  --group-directories-first --icons ."
-alias llll="eza -T --level=4  --group-directories-first --icons ."
+alias ls="eza -T --level=1  --group-directories-first --icons always"
+alias lls="eza -Tla --level=1  --group-directories-first --icons always"
+alias ll="eza -T --level=2  --group-directories-first --icons always"
+alias lll="eza -T --level=3  --group-directories-first --icons always"
+alias llll="eza -T --level=4  --group-directories-first --icons always"
 
 # fzf
 alias fzfp='fzf --preview="bat --color=always {}"'
@@ -121,5 +121,5 @@ unsetopt PROMPT_SP
 # -----------------
 # startup
 # -----------------
-fastfetch
+# fastfetch
 
