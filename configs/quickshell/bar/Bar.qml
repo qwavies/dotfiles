@@ -1,5 +1,6 @@
 import QtQuick
 import Quickshell
+import qs.services
 
 Variants { // ensures that bar is on all monitors
     model: Quickshell.screens
@@ -13,9 +14,9 @@ Variants { // ensures that bar is on all monitors
             left: true
             right: true
         }
-        margins.top: 4
+        margins.top: 3
 
-        implicitHeight: 50
+        implicitHeight: Theme.barHeight
         color: "transparent"
 
         BarLeft {

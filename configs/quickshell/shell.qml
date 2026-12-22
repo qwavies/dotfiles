@@ -1,6 +1,8 @@
 import Quickshell
 import qs.bar
+import qs.wallpaper
 
-Scope { // entry point into qs
-    Bar{}
+ShellRoot { // entry point into qs
+    Wallpaper {}
+    Bar {}
 }

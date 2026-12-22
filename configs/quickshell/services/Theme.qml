@@ -7,6 +7,8 @@ QtObject {
     readonly property int fontSize: 18
     readonly property int fontWeight: 680
 
+    readonly property int barHeight: 50
+
     // Catppuccin Frappe
     readonly property string crust: "#232634"
     readonly property string mantle: "#292c3c"

@@ -19,13 +19,13 @@ Singleton {
 
     function setVolume(volume: real): void {
         if (sink?.ready && sink?.audio) {
-            sink.audio.volume = volume
+            sink.audio.volume = volume;
         }
     }
 
     function toggleMute(): void {
         if (sink?.ready && sink?.audio) {
-            sink.audio.muted = !sink.audio.muted
+            sink.audio.muted = !sink.audio.muted;
         }
     }
 }

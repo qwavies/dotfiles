@@ -16,7 +16,9 @@ WrapperMouseArea {
     BarWrapper {
 
         RowLayout {
-            spacing: 6
+            // anchors.verticalCenter: parent.verticalCenter
+            // anchors.bottom
+            spacing: 10
             BarText {
                 text: {
                     if (Audio.muted) return ""
@@ -33,6 +35,5 @@ WrapperMouseArea {
         }
 
     }
-
 }
 

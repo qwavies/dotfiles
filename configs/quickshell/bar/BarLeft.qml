@@ -4,7 +4,7 @@ import qs.widgets
 
 BarWrapper {
     RowLayout {
-        spacing: 20
+        spacing: 10
 
         Wlogout {}
         Workspaces {}

@@ -16,7 +16,11 @@ RowLayout {
             implicitHeight: 32
             implicitWidth: 32
             radius: 10
-            color: (wsDelegate.modelData.active || mouseArea.containsMouse) ? Theme.blue : Theme.light_blue
+            color: {
+                if (wsDelegate.modelData.urgent) return Theme.red
+                if (wsDelegate.modelData.active || mouseArea.containsMouse) return Theme.blue
+                return Theme.light_blue
+            }
 
             BarText {
                 anchors.centerIn: parent
