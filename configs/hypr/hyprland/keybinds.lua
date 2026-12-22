@@ -74,6 +74,8 @@ hl.bind("SUPER + SHIFT + J", hl.dsp.window.move({ direction = "down" }))
 hl.bind("SUPER + SHIFT + K", hl.dsp.window.move({ direction = "up" }))
 hl.bind("SUPER + SHIFT + L", hl.dsp.window.move({ direction = "right" }))
 
+hl.bind("SUPER + V", hl.dsp.layout("togglesplit"))
+
 -- Adjust window size with SUPER + above vim motion
 hl.bind("SUPER + U", hl.dsp.window.resize({ x = -25, y = 0, relative = true}))
 hl.bind("SUPER + I", hl.dsp.window.resize({ x = 0, y = -25, relative = true}))
