@@ -37,7 +37,7 @@ config.window_padding = {
 
 config.window_decorations = "RESIZE|NONE"
 config.term = "xterm-256color"
-config.front_end = "OpenGL"
+config.front_end = "WebGpu"
 config.enable_wayland = true
 config.warn_about_missing_glyphs = true
 config.prefer_egl = true
@@ -324,8 +324,8 @@ config.window_frame = {
 
 config.inactive_pane_hsb = {
   -- brightness = 1.0,
-  -- brightness = 0.8,
-  brightness = 0.45,
+  brightness = 0.8,
+  -- brightness = 0.45,
   -- brightness = 0.2,
 }
 
