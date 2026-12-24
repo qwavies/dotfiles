@@ -1,5 +1,5 @@
 local terminal = "wezterm"
-local file_manager = "dolphin"
+local file_manager = "nautilus"
 local menu = "~/.config/rofi/launchers/type-2/launcher.sh || pkill rofi"
 
 -- Open terminal
