@@ -7,7 +7,7 @@ hl.config({
     kb_rules   = "",
 
     -- Specify if and how cursor movement should affect window focus
-    follow_mouse = 1,
+    follow_mouse = true,
 
     sensitivity = 0, -- -1.0 - 1.0, 0 means no modification.
 
@@ -20,9 +20,3 @@ hl.config({
     },
   },
 })
-
--- hl.device({
---   -- doesnt seem to work :(
---     name = "razer-razer-deathadder-v2-x-hyperspeed-mouse",
---     sensitivity = 1,
---   })
