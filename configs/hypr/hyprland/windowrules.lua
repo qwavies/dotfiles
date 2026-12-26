@@ -67,11 +67,11 @@ hl.window_rule({
 })
 
 -- stop wezterm blur
-hl.window_rule({
-  name = "wezterm-no-blur",
-  match = { class = "^(org.wezfurlong.wezterm)$" },
-  no_blur = true,
-})
+-- hl.window_rule({
+--   name = "wezterm-no-blur",
+--   match = { class = "^(org.wezfurlong.wezterm)$" },
+--   no_blur = true,
+-- })
 
 -- disable rounding for fullscreen applications
 hl.window_rule({
