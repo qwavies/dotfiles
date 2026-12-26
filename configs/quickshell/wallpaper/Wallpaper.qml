@@ -20,7 +20,7 @@ Variants { // ensures that wallpaper is applied to all monitors
             width: parent.width
             height: parent.height
             fillMode: Image.PreserveAspectCrop
-            source: Quickshell.env("HOME") + "/Pictures/wallpapers/minecraft-house-dark.png"
+            source: Quickshell.env("HOME") + "/Pictures/wallpapers/96_camera.jpg"
         }
     }
 }
