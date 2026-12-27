@@ -67,11 +67,11 @@ hl.window_rule({
 })
 
 -- stop wezterm blur
--- hl.window_rule({
---   name = "wezterm-no-blur",
---   match = { class = "^(org.wezfurlong.wezterm)$" },
---   no_blur = true,
--- })
+hl.window_rule({
+  name = "wezterm-no-blur",
+  match = { class = "^(org.wezfurlong.wezterm)$" },
+  no_blur = true,
+})
 
 -- disable rounding for fullscreen applications
 hl.window_rule({
@@ -92,4 +92,11 @@ hl.layer_rule({
   name = "wlogout-blur",
   match = { namespace = "logout_dialog" },
   blur = true,
+})
+
+hl.layer_rule({
+  name = "quickshell-blur",
+  match = { namespace = "quickshell-bar" },
+  blur = true,
+  ignore_alpha = 0.2,
 })
