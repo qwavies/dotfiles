@@ -22,8 +22,7 @@ RowLayout {
                 return Theme.light_blue
             }
 
-            BarText {
-                anchors.centerIn: parent
+            TopbarText {
                 text: wsDelegate.modelData.id
                 color: Theme.crust
             }

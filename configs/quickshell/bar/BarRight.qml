@@ -2,11 +2,14 @@ import qs.bar.components
 import QtQuick.Layouts
 
 RowLayout {
-    layoutDirection: Qt.RightToLeft
-    spacing: 16
+    anchors.right: parent.right
+    anchors.rightMargin: 12 // TODO:
+    anchors.verticalCenter: parent.verticalCenter
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    spacing: 5 // TODO:
 
-    Notifications {}
-    Volume {}
-    Temperature {}
-
+    Temperature {} // TODO
+    Volume {}// TODO
+    Notifications {} // TODO
 }

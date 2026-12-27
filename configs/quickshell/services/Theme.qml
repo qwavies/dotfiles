@@ -7,7 +7,8 @@ QtObject {
     readonly property int fontSize: 18
     readonly property int fontWeight: 680
 
-    readonly property int barHeight: 50
+    readonly property int _barHeight: 32
+    readonly property int barHeight: Screen ? Math.floor(Screen.height * _barHeight / 1080) : _barHeight
 
     // Catppuccin Frappe
     readonly property string crust: "#232634"

@@ -21,6 +21,8 @@ Variants { // ensures that wallpaper is applied to all monitors
             height: parent.height
             fillMode: Image.PreserveAspectCrop
             source: Quickshell.env("HOME") + "/Pictures/wallpapers/96_camera.jpg"
+            // source: Quickshell.env("HOME") + "/Pictures/wallpapers/96_glasses.jpg"
+            // source: Quickshell.env("HOME") + "/Pictures/wallpapers/katawoka029.png"
         }
     }
 }
