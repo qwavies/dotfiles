@@ -1,6 +1,5 @@
 import QtQuick.Layouts
 import qs.bar.components
-import qs.widgets
 
 RowLayout {
     anchors.left: parent.left

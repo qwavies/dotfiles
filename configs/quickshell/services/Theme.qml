@@ -4,7 +4,7 @@ import QtQuick
 
 QtObject {
     readonly property string fontFamily: "Adwaita Sans"
-    readonly property int fontSize: 18
+    readonly property int pointSize: 18
     readonly property int fontWeight: 680
 
     readonly property int _barHeight: 32

@@ -1,5 +1,4 @@
 import QtQuick
-import QtQuick.Layouts
 import qs.services
 import qs.widgets
 
@@ -10,9 +9,11 @@ TopbarElement {
         id: volumeText
         property string volumeIcon: {
             if (Audio.muted) return "   "
-            if (Audio.isHeadphones) return "   "
-            if (Audio.volume < 0.5) return "   "
-            return "    "
+            else if (Audio.isHeadphones) return "   "
+            else if (0.0 < Audio.volume && Audio.volume < 0.5) return "   "
+            else if (Audio.volume <= 0.0) return "   "
+            else if (Audio.volume >= 0.5) return "    "
+            else return "    "
         }
         text: volumeIcon + Math.round(Audio.volume * 100) + "%"
 

@@ -1,9 +1,7 @@
 import QtQuick
-import QtQuick.Layouts
 import Quickshell
 import Quickshell.Wayland
 import qs.services
-import qs.bar.components // TODO: ???
 
 Variants { // ensures that bar is on all monitors
     model: Quickshell.screens
@@ -31,7 +29,7 @@ Variants { // ensures that bar is on all monitors
             implicitHeight: Math.round(Theme.barHeight * 0.82)
 
             radius: height * 0.45
-            color: Qt.rgba(0.24, 0.24, 0.25, 0.49)
+            color: Qt.rgba(0.28, 0.24, 0.28, 0.49)
             border.width: 2
             border.color: Qt.rgba(0.24, 0.24, 0.25, 0.514)
 

@@ -25,6 +25,8 @@ RowLayout {
             TopbarText {
                 text: wsDelegate.modelData.id
                 color: Theme.crust
+
+                layer.enabled: false
             }
 
             MouseArea {
