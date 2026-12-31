@@ -16,7 +16,7 @@ Scope {
         imageSupported: true
 
         onNotification: n => {
-            console.log("timeout:", n.expireTimeout)
+            // console.log("timeout:", n.expireTimeout)
             // console.log("SUMMARY:", n.summary, "BODY:", n.body)
 
             history.insert(0, {
@@ -43,7 +43,7 @@ Scope {
         anchors.top: true
         anchors.right: true
 
-        implicitWidth: Screen.width * 0.13
+        implicitWidth: Screen.width * 0.12
         implicitHeight: Math.max(1, notificationPopup.implicitHeight)
         color: "transparent"
 

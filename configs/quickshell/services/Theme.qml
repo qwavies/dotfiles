@@ -26,4 +26,6 @@ QtObject {
 
     readonly property string light_blue: "#c6d0f5"
 
+    readonly property string transparent_grey: Qt.rgba(0.28, 0.24, 0.28, 0.49)
+    readonly property string transparent_grey_border: Qt.rgba(0.24, 0.24, 0.25, 0.514)
 }

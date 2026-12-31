@@ -13,7 +13,7 @@ Rectangle {
     Layout.fillWidth: true
     Layout.preferredHeight: 80
     radius: 8
-    color: Theme.surface0
+    color: Theme.transparent_grey
     border.width: 2
     border.color: modelData.urgency === NotificationUrgency.Critical ? Theme.red : Theme.blue
 
