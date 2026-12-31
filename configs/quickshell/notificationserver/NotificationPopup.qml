@@ -1,4 +1,5 @@
 import Quickshell
+import Quickshell.Wayland
 import Quickshell.Services.Notifications
 import QtQuick
 import QtQuick.Layouts
@@ -6,6 +7,9 @@ import QtQuick.Layouts
 PanelWindow {
     id: popupWindow
     required property var server
+
+    visible: !popupWindow.server.centerOpen
+    WlrLayershell.layer: WlrLayer.Overlay
 
     anchors.top: true
     anchors.right: true
@@ -23,7 +27,6 @@ PanelWindow {
 
         Repeater {
             model: popupWindow.server.trackedNotifications
-            visible: popupWindow.server.centerOpen
             delegate: NotificationCard {
                 id: notificationCard
                 Timer {

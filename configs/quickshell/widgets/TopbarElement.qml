@@ -2,7 +2,7 @@ import QtQuick
 import QtQuick.Layouts
 
 Rectangle {
-    implicitHeight: parent.height
+    Layout.fillHeight: true
     Layout.alignment: Qt.AlignVCenter
     color: "transparent"
 }
