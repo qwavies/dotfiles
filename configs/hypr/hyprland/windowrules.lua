@@ -96,7 +96,7 @@ hl.layer_rule({
 
 hl.layer_rule({
   name = "quickshell-blur",
-  match = { namespace = "quickshell-bar" },
+  match = { namespace = "quickshell-(bar|notification-popup)" },
   blur = true,
   ignore_alpha = 0.2,
 })

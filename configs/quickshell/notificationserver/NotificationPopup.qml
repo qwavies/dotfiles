@@ -10,6 +10,7 @@ PanelWindow {
 
     visible: !popupWindow.server.centerOpen
     WlrLayershell.layer: WlrLayer.Overlay
+    WlrLayershell.namespace: "quickshell-notification-popup"
 
     anchors.top: true
     anchors.right: true

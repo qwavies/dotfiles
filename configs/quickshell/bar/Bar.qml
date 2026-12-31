@@ -41,14 +41,6 @@ Variants { // ensures that bar is on all monitors
                 BarMiddle {}
 
                 BarRight {}
-
-                /*
-                 TODO: 
-                 - [ ] see if I still like white buttons or just transparent all the way
-                 - [ ] dynamic font size
-                 - [ ] everything else
-                 - [ ] transform the bar or dropdown menus?
-                 */
             }
         }
     }
