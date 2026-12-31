@@ -1,9 +1,10 @@
 import QtQuick
 import Quickshell.Io
 import qs.widgets
+import qs.services
 
 TopbarElement {
-    implicitWidth: notificationText.implicitWidth + 30 // TODO:
+    implicitWidth: notificationText.implicitWidth + Theme.barComponentSpacing
 
     TopbarText {
         id: notificationText

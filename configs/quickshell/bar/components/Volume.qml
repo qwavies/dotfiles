@@ -3,7 +3,7 @@ import qs.services
 import qs.widgets
 
 TopbarElement {
-    implicitWidth: volumeText.implicitWidth + 30 // TODO:
+    implicitWidth: volumeText.implicitWidth + Theme.barComponentSpacing
 
     TopbarText {
         id: volumeText

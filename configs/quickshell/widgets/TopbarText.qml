@@ -12,7 +12,7 @@ Text {
     layer.enabled: true
     layer.effect: MultiEffect {
         shadowEnabled: true
-        shadowColor: "#80000000"
+        shadowColor: Theme.transparent_grey
         shadowHorizontalOffset: 1
         shadowVerticalOffset: 1
         blurMax: 4

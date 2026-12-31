@@ -3,9 +3,9 @@ import qs.bar.components
 
 RowLayout {
     anchors.left: parent.left
-    anchors.leftMargin: 12 // TODO:
+    anchors.leftMargin: Math.round(parent.width * 0.008)
     anchors.verticalCenter: parent.verticalCenter
-    spacing: 8 // TODO:
+    spacing: Math.round(parent.width * 0.004)
 
     Wlogout {}
     Workspaces {}

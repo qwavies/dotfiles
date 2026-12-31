@@ -10,6 +10,8 @@ QtObject {
     readonly property int _barHeight: 32
     readonly property int barHeight: Screen ? Math.floor(Screen.height * _barHeight / 1080) : _barHeight
 
+    readonly property int barComponentSpacing: Math.round(Screen.width * 0.008)
+
     // Catppuccin Frappe
     readonly property string crust: "#232634"
     readonly property string mantle: "#292c3c"

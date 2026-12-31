@@ -2,10 +2,10 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import qs.widgets
+import qs.services
 
 TopbarElement {
-    implicitWidth: wlogoutText.implicitWidth + 10 // TODO:
-
+    implicitWidth: wlogoutText.implicitWidth + (Theme.barComponentSpacing * 0.3)
     TopbarText {
         id: wlogoutText
         text: "󰣇"

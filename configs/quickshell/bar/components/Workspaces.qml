@@ -5,7 +5,7 @@ import qs.services
 import qs.widgets
 
 RowLayout {
-    spacing: 8
+    spacing: Math.round(Theme.barHeight * 0.12)
     Repeater {
         model: Hyprland.workspaces
 
@@ -13,9 +13,9 @@ RowLayout {
             id: wsDelegate
             required property var modelData
 
-            implicitHeight: 32
-            implicitWidth: 32
-            radius: 10
+            implicitHeight: Theme.barHeight * 0.5
+            implicitWidth: Theme.barHeight * 0.5
+            radius: Math.round(height * 0.3)
             color: {
                 if (wsDelegate.modelData.urgent) return Theme.red
                 if (wsDelegate.modelData.active || mouseArea.containsMouse) return Theme.blue

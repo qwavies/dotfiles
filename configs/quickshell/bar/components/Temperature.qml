@@ -3,7 +3,7 @@ import qs.widgets
 import qs.services
 
 TopbarElement {
-    implicitWidth: temperatureText.implicitWidth + 30 // TODO:
+    implicitWidth: temperatureText.implicitWidth + Theme.barComponentSpacing
 
     TopbarText {
         id: temperatureText

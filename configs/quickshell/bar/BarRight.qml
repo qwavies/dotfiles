@@ -3,9 +3,9 @@ import QtQuick.Layouts
 
 RowLayout {
     anchors.right: parent.right
-    anchors.rightMargin: 12 // TODO:
+    anchors.rightMargin: Math.round(parent.width * 0.008)
     anchors.verticalCenter: parent.verticalCenter
-    spacing: 5 // TODO:
+    spacing: Math.round(parent.width * 0.004)
 
     Temperature {} // TODO
     Volume {}// TODO
