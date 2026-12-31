@@ -1,4 +1,5 @@
 import Quickshell
+import Quickshell.Wayland
 import QtQuick
 import QtQuick.Layouts
 
@@ -7,6 +8,7 @@ PanelWindow {
     required property var server
 
     visible: centerWindow.server.centerOpen
+    WlrLayershell.layer: WlrLayer.Overlay
     anchors.top: true
     anchors.right: true
 
