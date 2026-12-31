@@ -1,10 +1,8 @@
 import QtQuick
-import qs.services
+import QtQuick.Layouts
 
 Rectangle {
     implicitHeight: parent.height
-    // implicitWidth: temperatureText.implicitWidth + 30 // TODO:
-    anchors.verticalCenter: parent.verticalCenter
-    // color: Theme.blue
+    Layout.alignment: Qt.AlignVCenter
     color: "#00000000"
 }
