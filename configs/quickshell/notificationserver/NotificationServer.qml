@@ -15,19 +15,19 @@ Scope {
         bodySupported: true
         imageSupported: true
 
-        onNotification: n => {
+        onNotification: notification => {
             // console.log("timeout:", n.expireTimeout)
             // console.log("SUMMARY:", n.summary, "BODY:", n.body)
 
             history.insert(0, {
-                summary: n.summary,
-                body: n.body,
-                appName: n.appName,
-                urgency: n.urgency,
+                summary: notification.summary,
+                body: notification.body,
+                appName: notification.appName,
+                urgency: notification.urgency,
                 time: Qt.formatDateTime(new Date(), "HH:mm") // TODO: right format?
             })
 
-            n.tracked = true
+            notification.tracked = true
         }
     }
 

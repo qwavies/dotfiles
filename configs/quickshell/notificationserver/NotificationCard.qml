@@ -3,29 +3,35 @@ import QtQuick
 import QtQuick.Layouts
 import qs.services
 
-// need to add mouse area logic
-// - to highlight selected
-// - when clicked, open the app it sent from
 Rectangle {
     id: notificationCard
     required property var modelData
 
-    Layout.fillWidth: true
-    Layout.preferredHeight: 80
-    radius: 8
+    readonly property int cardWidth: Math.round(Screen.width * 0.12)
+    readonly property int minCardHeight: 75
+    readonly property int contentPadding: 10
+    readonly property int imageSize: Math.round(cardWidth * 0.12)
+
+    implicitWidth: cardWidth
+    implicitHeight: Math.max(minCardHeight, contentLayout.implicitHeight + contentPadding * 2)
+    radius: 14
     color: Theme.transparent_grey
     border.width: 2
     border.color: modelData.urgency === NotificationUrgency.Critical ? Theme.red : Theme.blue
 
     RowLayout {
-        anchors.fill: parent
-        anchors.margins: 10
+        id: contentLayout
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+        anchors.leftMargin: notificationCard.contentPadding
+        anchors.rightMargin: notificationCard.contentPadding
         spacing: 10
 
         Image {
-            Layout.preferredHeight: 36
-            Layout.preferredWidth: 36
-            Layout.alignment: Qt.AlignTop
+            Layout.preferredHeight: notificationCard.imageSize
+            Layout.preferredWidth: notificationCard.imageSize
+            Layout.alignment: Qt.AlignVCenter
             fillMode: Image.PreserveAspectFit
             visible: source.toString() !== ""
             source: notificationCard.modelData.image || notificationCard.modelData.appIcon || ""
@@ -54,7 +60,7 @@ Rectangle {
                 font.pointSize: Theme.pointSize - 3
                 font.weight: Theme.fontWeight * 0.8
                 font.family: Theme.fontFamily
-                wrapMode: Text.WordWrap
+                wrapMode: Text.Wrap
             }
         }
     }

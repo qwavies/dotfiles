@@ -15,7 +15,7 @@ PanelWindow {
     anchors.top: true
     anchors.right: true
 
-    implicitWidth: Screen.width * 0.12
+    implicitWidth: Math.max(1, notificationPopup.implicitWidth)
     implicitHeight: Math.max(1, notificationPopup.implicitHeight)
     color: "transparent"
 
@@ -23,7 +23,6 @@ PanelWindow {
 
     ColumnLayout {
         id: notificationPopup
-        width: parent.width
         spacing: 10
 
         Repeater {

@@ -12,7 +12,7 @@ PanelWindow {
     anchors.top: true
     anchors.right: true
 
-    implicitWidth: 380
+    implicitWidth: notificationCenter.implicitWidth + 24
     implicitHeight: notificationCenter.implicitHeight + 24
     color: "transparent"
 
@@ -27,7 +27,9 @@ PanelWindow {
 
         ColumnLayout {
             id: notificationCenter
-            anchors.fill: parent
+            anchors.top: parent.top
+            anchors.left: parent.left
+            anchors.right: parent.right
             anchors.margins: 12
             spacing: 10
 
@@ -57,8 +59,6 @@ PanelWindow {
             // actual list of notifications
             ColumnLayout {
                 id: cardCol
-                implicitWidth: parent.width
-                // anchors.margins: 8
                 spacing: 2
 
                 Repeater {
